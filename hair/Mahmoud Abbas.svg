@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Hair" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0f1fc;
+      }
+
+      .cls-2 {
+        opacity: .2;
+      }
+    </style>
+  </defs>
+  <g id="Mahmoud_Abbas" data-name="Mahmoud Abbas">
+    <polygon class="cls-1" points="333 90 162 90 144 108 144 207 162 207 162 108 342 108 342 207 360 207 360 117 333 90"/>
+    <polygon class="cls-2" points="162 108 342 108 333 99 162 108"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Hair" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        opacity: .09;
+      }
+    </style>
+  </defs>
+  <g id="Ben_Gurion" data-name="Ben Gurion">
+    <g>
+      <polygon class="cls-1" points="369 216 342 225 342 108 405 63 351 108 432 72 423 117 432 135 423 171 369 216"/>
+      <polygon class="cls-1" points="162 108 198 108 126 72 117 90 81 81 84.46 126 108 171 94.85 171 99 189 126 207 162 216 162 108 162 108"/>
+      <polygon class="cls-2" points="342 225 369 216 423 171 369 198 396 153 351 180 387 135 351 153 342 108 342 225"/>
+      <polygon class="cls-1" points="324 90 315 108 288 81 306 108 252 108 207 108 162 72 198 108 324 108 324 90"/>
+      <polygon class="cls-2" points="162 216 126 207 99 189 135 198 117 171 153 180 126 135 153 153 162 108 162 216"/>
+      <polygon class="cls-1" points="252 108 252 63 243 108 252 108"/>
+      <polygon class="cls-1" points="324 108 333 81 333 108 333 108 369 72 342 108 324 108"/>
+      <polygon class="cls-1" points="270 108 261 81 279 108 270 108"/>
+    </g>
+  </g>
+</svg>
