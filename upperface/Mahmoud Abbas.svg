@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #bc9d95;
+      }
+
+      .cls-2 {
+        stroke: #cc5e5e;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-width: .75px;
+      }
+
+      .cls-3 {
+        opacity: .11;
+        stroke: #000;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        opacity: .51;
+      }
+
+      .cls-4 {
+        fill: #c6af9e;
+        opacity: .7;
+        stroke: #7f756b;
+      }
+    </style>
+  </defs>
+  <g id="Mahmoud_Abbas" data-name="Mahmoud Abbas">
+    <g id="Ursula_von_der_Leyen" data-name="Ursula von der Leyen">
+      <g id="Ursula_von_der_Leyen-2" data-name="Ursula von der Leyen">
+        <polygon class="cls-1" points="342 108 162 108 162 207 126 207 126 261 162 261 342 261 351 189 342 108"/>
+      </g>
+    </g>
+    <g>
+      <polygon class="cls-6" points="279 153 252 180 261 180 279 162 297 180 279 153"/>
+      <polyline class="cls-6" points="234 174 225 171 207 180 252 180 234 174"/>
+      <polygon points="252 189 261 198 279 207 252 198 225 207 243 198 252 189"/>
+      <polyline class="cls-4" points="279 207.22 252 198 252 198 225 207.22 225 233.28 279 233.28 279 207.22"/>
+      <polyline class="cls-2" points="225 207 252 198 279 207"/>
+      <line class="cls-3" x1="279" y1="234" x2="315" y2="243"/>
+      <line class="cls-3" x1="225" y1="234" x2="198" y2="243"/>
+      <line class="cls-3" x1="252" y1="180" x2="252" y2="144"/>
+      <path class="cls-5" d="M314,190v34h-61v-34h61M315,189h-63v36h63v-36h0Z"/>
+      <path class="cls-5" d="M251,190v34h-61v-34h61M252,189h-63v36h63v-36h0Z"/>
+    </g>
+  </g>
+</svg>

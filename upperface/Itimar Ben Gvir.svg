@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d7beae;
+      }
+
+      .cls-2 {
+        fill: #595858;
+      }
+
+      .cls-3 {
+        opacity: .11;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        opacity: .23;
+      }
+
+      .cls-6 {
+        opacity: .51;
+      }
+
+      .cls-7 {
+        opacity: .17;
+      }
+    </style>
+  </defs>
+  <g id="Ben_Gvir" data-name="Ben Gvir">
+    <g id="face_top" data-name="face top">
+      <polygon class="cls-1" points="342 108 162 108 162 207 126 207 126 261 162 261 342 261 351 189 342 108"/>
+    </g>
+    <g>
+      <g>
+        <g>
+          <polygon class="cls-7" points="261 216 243 216 234 207 270 207 261 216"/>
+          <polygon class="cls-6" points="207 189 234 180 243 171 207 189"/>
+          <polygon class="cls-6" points="297 189 270 180 261 171 297 189"/>
+          <polygon points="252 198 252 198 270 207 234 207 252 198"/>
+          <polyline class="cls-3" points="216 162 261 153 288 162"/>
+          <polyline class="cls-3" points="243 144 261 144 279 144"/>
+          <line class="cls-3" x1="261" y1="135" x2="288" y2="135"/>
+        </g>
+        <path class="cls-5" d="M296.29,207.71v25.59h-34.59v-25.59h34.59M297,207h-36v27h36v-27h0Z"/>
+        <path class="cls-5" d="M242.29,207.71v25.59h-34.59v-25.59h34.59M243,207h-36v27h36v-27h0Z"/>
+        <polygon class="cls-4" points="261 198 270 207 234 207 243 198 261 198"/>
+        <path class="cls-2" d="M305,199v43h-52v-43h52M306,198h-54v45h54v-45h0Z"/>
+        <path class="cls-2" d="M251,199v43h-52v-43h52M252,198h-54v45h54v-45h0Z"/>
+      </g>
+      <line class="cls-4" x1="261" y1="216" x2="243" y2="216"/>
+    </g>
+  </g>
+</svg>

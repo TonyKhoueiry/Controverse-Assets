@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: .5px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        opacity: .2;
+      }
+
+      .cls-2 {
+        stroke-width: .41px;
+      }
+
+      .cls-4 {
+        opacity: .51;
+      }
+
+      .cls-5 {
+        opacity: .09;
+      }
+
+      .cls-6 {
+        opacity: .15;
+      }
+
+      .cls-7 {
+        fill: #d6b7b0;
+      }
+    </style>
+  </defs>
+  <g id="Hitler">
+    <g id="face_top" data-name="face top">
+      <polygon class="cls-7" points="342 108 162 108 162 207 126 207 126 261 162 261 252 261 342 261 351 189 342 108"/>
+    </g>
+    <g>
+      <polygon class="cls-4" points="297 207 297 216 288 207 261 207 252 198 297 207"/>
+      <polygon class="cls-4" points="207 207 207 216 216 207 243 207 252 198 207 207"/>
+      <polygon points="252 207 279 216 288 225 270 216 234 216 216 225 225 216 252 207"/>
+      <polygon class="cls-3" points="306 252 342 225 315 243 297 243 306 252"/>
+      <polygon class="cls-3" points="198 252 162 225 189 243 207 243 198 252"/>
+      <polygon class="cls-5" points="288 225 216 225 234 234 270 234 288 225"/>
+      <line class="cls-1" x1="252" y1="171" x2="252" y2="198"/>
+      <line class="cls-2" x1="261" y1="171" x2="261" y2="189"/>
+      <line class="cls-2" x1="247.5" y1="180" x2="247.5" y2="198"/>
+      <g class="cls-6">
+        <path d="M269.88,216.5l17,8.5-17,8.5h-35.76l-17-8.5,17-8.5h35.76M270,216h-36l-18,9,18,9h36l18-9-18-9h0Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
