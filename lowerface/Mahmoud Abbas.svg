@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0f1fc;
+        opacity: .6;
+      }
+
+      .cls-2 {
+        fill: #bc9d95;
+      }
+
+      .cls-3 {
+        stroke: #000;
+      }
+
+      .cls-3, .cls-4 {
+        opacity: .11;
+      }
+
+      .cls-3, .cls-5 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-6 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        stroke: #221f20;
+        stroke-width: 1px;
+      }
+    </style>
+  </defs>
+  <g id="Mahmoud_Abbas" data-name="Mahmoud Abbas">
+    <polyline class="cls-2" points="162 261 162 342 189 342 189 503.82 315 503.82 315 342 342 342 342 261 252 243 162 261"/>
+    <g id="Mahmoud_Abbas-2" data-name="Mahmoud Abbas">
+      <g>
+        <line class="cls-3" x1="306" y1="306" x2="306" y2="288"/>
+        <line class="cls-3" x1="198" y1="306" x2="198" y2="288"/>
+      </g>
+      <polygon class="cls-6" points="297 324 315 342 333 342 297 324"/>
+      <polygon class="cls-6" points="189 342 207 324 171 342 189 342"/>
+      <polygon class="cls-1" points="198 279 216 270 288 270 306 279 288 261 216 261 198 279"/>
+      <polyline class="cls-3" points="216 315 225 324 279 324 288 315"/>
+      <polygon class="cls-6" points="189.04 342 216 378 279 351 243 351 189.04 342"/>
+      <polygon class="cls-6" points="279 324 225 333 216 315 225 324 279 324"/>
+      <polygon class="cls-4" points="270 279 252 270 234 279 252 279 270 279"/>
+      <polyline class="cls-5" points="306 288 306 279 288 270 216 270 198 279 198 288"/>
+    </g>
+  </g>
+</svg>
