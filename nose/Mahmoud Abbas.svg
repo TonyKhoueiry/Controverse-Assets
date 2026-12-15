@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Nose" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #bc9d95;
+      }
+
+      .cls-2 {
+        opacity: .2;
+      }
+    </style>
+  </defs>
+  <g id="Mahmoud_Abbas" data-name="Mahmoud Abbas">
+    <g id="Lennon">
+      <polygon class="cls-1" points="342 108 342 261 396 261 396 216 396 216 342 108"/>
+    </g>
+    <polygon class="cls-2" points="342 261 342 234 351 252 378 261 342 261"/>
+  </g>
+</svg>
