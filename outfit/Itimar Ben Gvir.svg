@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #343a46;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #80589c;
+      }
+
+      .cls-4 {
+        opacity: .23;
+      }
+
+      .cls-5 {
+        opacity: .2;
+      }
+    </style>
+  </defs>
+  <g id="Ben_Gvir" data-name="Ben Gvir">
+    <polygon class="cls-2" points="189 342 189 360 144 504 360 504 315 351 315 342 252 378 189 342"/>
+    <polygon class="cls-3" points="252 387 225 369 216 378 243 405 226.27 504 248.12 504 278.72 504 252 405 288 378 279 369 252 387"/>
+    <polygon class="cls-4" points="244.48 504 243 405 252 387 225 369 216 378 243 405 224.81 504 244.48 504"/>
+    <polygon class="cls-1" points="189 349.88 153 349.88 153 504 351 504 351 350.51 315 350.51 253.23 495 189 349.88"/>
+    <polygon class="cls-4" points="252 378 225 369 216 378 207 387 234 378 252 396 297 387 288 378 279 369 252 378"/>
+    <rect class="cls-5" x="153" y="350.54" width="27" height="153.46"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #191713;
+      }
+    </style>
+  </defs>
+  <g id="Hitler">
+    <polygon class="cls-1" points="315 351 252 369 189 351 189 504 315 504 315 351"/>
+    <polygon points="261 387 252 369 243 387 252 468 252 468 261 387"/>
+    <polygon class="cls-2" points="315 351 315 351 252 423 189 351 189 351 171 351 171 504 189 504 315 504 333 504 333 351 315 351"/>
+  </g>
+</svg>
