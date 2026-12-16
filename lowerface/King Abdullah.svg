@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c2918f;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        opacity: .23;
+      }
+
+      .cls-4 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        opacity: .1;
+      }
+
+      .cls-6 {
+        fill: #e3e3e3;
+        opacity: .5;
+      }
+
+      .cls-7 {
+        fill: #dfc3bd;
+      }
+    </style>
+  </defs>
+  <g id="King_Abdallah_II" data-name="King Abdallah II">
+    <g>
+      <polyline class="cls-7" points="162 261 162 342 189 342 189 503.82 315 503.82 315 342 342 342 342 261 252 243 162 261"/>
+      <polygon class="cls-6" points="261 261 252 261 243 261 180 279 180 288 189 288 207 288 225 279 279 279 297 288 315 288 324 288 324 279 261 261"/>
+      <polygon class="cls-5" points="252 261 252 261 243 261 189 288 243 279 243 270 252 261"/>
+      <polygon class="cls-5" points="252 261 252 261 261 261 315 288 261 279 261 270 252 261"/>
+      <g>
+        <polygon class="cls-1" points="194.95 288.41 233.76 269 270.24 269 309.31 288.54 242.97 298.01 194.95 288.41"/>
+        <path class="cls-7" d="M270,270l36,18-63,9-45-9,36-18h36M270.47,268h-36.94l-.42.21-36,18-5.21,2.61,5.72,1.14,45,9,.34.07.34-.05,63-9,6.34-.91-5.73-2.86-36-18-.42-.21h0Z"/>
+      </g>
+      <polyline class="cls-2" points="315 288 252 279 189 288"/>
+      <polygon class="cls-4" points="252 342 315 342 315 342 315 342 288 396 279 369 270 360 252 360 225 369 189 432 189 342 252 342"/>
+      <polygon class="cls-6" points="162 261 162 342 189 342 252 360 315 342 342 342 342 261 333 333 315 333 306 333 198 333 189 333 171 333 162 261"/>
+      <rect class="cls-3" x="234" y="306" width="36" height="9"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f6f6f6;
+      }
+
+      .cls-2 {
+        fill: #b7827f;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        opacity: .23;
+      }
+
+      .cls-5 {
+        opacity: .2;
+      }
+
+      .cls-6 {
+        opacity: .11;
+      }
+
+      .cls-7 {
+        fill: #dfc8c3;
+      }
+    </style>
+  </defs>
+  <g id="Einstein">
+    <g>
+      <g>
+        <polyline class="cls-7" points="162 261 162 342 189 342 189 503.82 315 503.82 315 342 342 342 342 261 252 243 162 261"/>
+        <g>
+          <g>
+            <g>
+              <polygon class="cls-5" points="243 351 261 351 306 342 315 342 315 342 288 396 288 360 252 369 306 342 252 360 225 369 189 432 189 342 198 342 243 351"/>
+              <g class="cls-4">
+                <rect x="243" y="306" width="18" height="9"/>
+              </g>
+            </g>
+            <polygon class="cls-5" points="306 306 306 342 315 342 306 306"/>
+            <polygon class="cls-5" points="333 306 315 342 324 342 333 306"/>
+            <polygon class="cls-5" points="198 342 198 306 189 342 198 342"/>
+            <polygon class="cls-2" points="243 306 225 288 279 288 261 306 243 306"/>
+            <polygon class="cls-5" points="171 306 180 342 189 342 171 306"/>
+          </g>
+          <polyline class="cls-3" points="279 288 252 288 225 288"/>
+        </g>
+      </g>
+      <polygon class="cls-1" points="288 261 270 261 234 261 216 261 205.2 270 198 306 234 297 243 297 261 297 270 297 306 306 298.8 270 288 261"/>
+      <polygon class="cls-5" points="198 306 207 297 216 297 225 288 225 297 261 297 270 279 279 297 279 297 279 288 288 297 297 297 306 306 279 306 270 297 270 306 261 306 234 306 198 306"/>
+      <polygon class="cls-6" points="324 288 315 279 315 261 324 261 324 288"/>
+      <polygon class="cls-6" points="189 279 180 288 180 261 189 261 189 279"/>
+    </g>
+    <polygon class="cls-5" points="243 297 243 288 234 297 243 297"/>
+  </g>
+</svg>
