@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Prop_1" data-name="Prop 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        opacity: .3;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #f6f6f6;
+        opacity: .24;
+      }
+
+      .cls-3 {
+        opacity: .23;
+      }
+
+      .cls-4 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        opacity: .11;
+      }
+
+      .cls-6 {
+        fill: #dfc8c3;
+      }
+
+      .cls-7 {
+        fill: #3f3d3b;
+      }
+    </style>
+  </defs>
+  <g id="Einstein_Pipe" data-name="Einstein Pipe">
+    <g>
+      <g>
+        <polygon points="108 378 117 369 108 360 90 372 99 387 108 378"/>
+        <g>
+          <polygon class="cls-6" points="90 396 99 405 117 441 90 504 135 504 144 468 162 459 180 423 180 414 162 396 153 378 135 360 99 378 90 396"/>
+          <polygon class="cls-3" points="117 396 153 378 153 378 135 378 117 396"/>
+          <line class="cls-1" x1="135" y1="405" x2="162" y2="396"/>
+          <line class="cls-1" x1="153" y1="423" x2="180" y2="414"/>
+          <polygon class="cls-5" points="99 405 90 396 99 378 144 441 117 441 99 405"/>
+          <polygon class="cls-7" points="144 369 207 351 207 360 153 378 144 369"/>
+        </g>
+        <polygon points="144 369 198 360 207 360 153 378 144 369"/>
+        <polygon class="cls-2" points="94.5 360 85.5 333 94.5 315 81 297 81 243 85.5 279 85.5 297 103.5 315 90 333 94.5 360"/>
+      </g>
+      <polygon class="cls-4" points="126 504 135 504 144 468 126 504"/>
+      <polygon class="cls-4" points="162 459 162 441 180 423 162 459"/>
+    </g>
+  </g>
+</svg>
