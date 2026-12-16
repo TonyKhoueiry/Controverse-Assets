@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c8a296;
+      }
+
+      .cls-2 {
+        stroke-width: .71px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4, .cls-3 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        fill: #f49292;
+      }
+    </style>
+  </defs>
+  <g id="Dali">
+    <polygon class="cls-1" points="162 260.86 162 342 189 342 189 504 315 504 315 342 342 342 342 260.86 252 243 162 260.86"/>
+    <polygon points="315 279 306 306 279 306 261 306 306 315 315 279"/>
+    <polygon points="198 306 189 279 198 315 243 306 225 306 198 306"/>
+    <g class="cls-4">
+      <polygon points="207 342 234 360 270 360 297 342 315 342 315 360 189 387 189 342 207 342"/>
+    </g>
+    <rect class="cls-5" x="234" y="315" width="36" height="9"/>
+    <polygon points="261 315 243 315 252 324 261 315"/>
+    <g class="cls-4">
+      <polygon points="279 342 252 333 225 342 243 324 261 324 279 342"/>
+    </g>
+    <polyline class="cls-2" points="288 333 270 315 234 315 216 333"/>
+  </g>
+  <line class="cls-3" x1="234" y1="324" x2="270" y2="324"/>
+</svg>
