@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #af3634;
+        opacity: .14;
+      }
+
+      .cls-2 {
+        stroke: #ae938b;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        opacity: .5;
+        stroke: #000;
+      }
+
+      .cls-5 {
+        opacity: .2;
+      }
+
+      .cls-6 {
+        fill: #ae938b;
+      }
+
+      .cls-4 {
+        opacity: .15;
+        stroke: #1a1a1a;
+      }
+
+      .cls-7 {
+        fill: #7e5d5c;
+      }
+    </style>
+  </defs>
+  <g id="Sinwar">
+    <g>
+      <polygon class="cls-6" points="351 198 342 108 162 108 162 207 126 207 126 261 342 261 351 198"/>
+      <g>
+        <rect class="cls-7" x="315" y="216" width="9" height="9"/>
+        <polygon class="cls-1" points="315 243 306 252 297 225 315 225 315 243"/>
+        <polygon class="cls-1" points="198 252 189 243 189 225 207 225 198 252"/>
+        <line class="cls-4" x1="207" y1="207" x2="189" y2="207"/>
+        <polyline class="cls-4" points="297 135 252 144 207 135"/>
+        <line class="cls-4" x1="315" y1="198" x2="297" y2="207"/>
+        <polyline class="cls-4" points="207 144 252 153 297 144"/>
+        <polyline class="cls-4" points="315 207 297 207 315 216"/>
+        <polyline class="cls-4" points="189 198 207 207 189 216"/>
+        <line class="cls-4" x1="252" y1="198" x2="252" y2="171"/>
+        <polyline class="cls-4" points="207 153 252 171 297 153"/>
+        <polyline class="cls-5" points="297 225 306 198 198 198 207 225"/>
+        <polygon points="207 207 216 198 288 198 297 207 252 207 207 207"/>
+        <polyline class="cls-3" points="297 207 297 225 207 225 207 207"/>
+        <line class="cls-2" x1="225" y1="216" x2="279" y2="216"/>
+        <polygon points="297 180 252 198 279 198 306 198 297 180"/>
+        <polygon points="207 180 252 198 225 198 198 198 207 180"/>
+      </g>
+    </g>
+  </g>
+</svg>
