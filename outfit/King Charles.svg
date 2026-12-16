@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #2e458b;
+      }
+
+      .cls-5 {
+        fill: #bccbdf;
+      }
+
+      .cls-6 {
+        fill: #9b2131;
+      }
+
+      .cls-7 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-2 {
+        stroke: #fff;
+        stroke-width: .5px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-8 {
+        fill: #fff;
+      }
+
+      .cls-9 {
+        fill: #7286e2;
+      }
+
+      .cls-10 {
+        opacity: .35;
+      }
+
+      .cls-11 {
+        opacity: .23;
+      }
+
+      .cls-12 {
+        opacity: .2;
+      }
+
+      .cls-13 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-3 {
+        stroke: #a79c33;
+      }
+    </style>
+    <clipPath id="clippath">
+      <polygon class="cls-1" points="234 396 252 387 252 387 270 396 252 414 279 495 252 504 234 495 243 414 234 396"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="189 360 144 360 144 504 360 504 360 360 315 360 252 504 189 360"/>
+    </clipPath>
+  </defs>
+  <g id="King_Charles" data-name="King Charles">
+    <g>
+      <polygon class="cls-8" points="189 360 144 360 144 504 360 504 360 360 315 360 252 387 252 387 189 360"/>
+      <g class="cls-13">
+        <g>
+          <polygon class="cls-4" points="275.36 359.88 221.36 396.12 221.36 378.12 275.36 341.88 275.36 359.88"/>
+          <polygon class="cls-6" points="275.36 377.88 221.36 414.12 221.36 396.12 275.36 359.88 275.36 377.88"/>
+          <polygon class="cls-4" points="275.36 395.88 221.36 432.12 221.36 414.12 275.36 377.88 275.36 395.88"/>
+          <polygon class="cls-6" points="275.36 413.88 221.36 450.12 221.36 432.12 275.36 395.88 275.36 413.88"/>
+          <polygon class="cls-4" points="275.36 431.88 221.36 468.12 221.36 450.12 275.36 413.88 275.36 431.88"/>
+          <polygon class="cls-6" points="275.36 449.88 221.36 486.12 221.36 468.12 275.36 431.88 275.36 449.88"/>
+          <polygon class="cls-4" points="275.36 467.88 221.36 504.12 221.36 486.12 275.36 449.88 275.36 467.88"/>
+          <polygon class="cls-6" points="275.36 485.88 221.36 522.12 221.36 504.12 275.36 467.88 275.36 485.88"/>
+          <line class="cls-3" x1="221.36" y1="432.12" x2="275.36" y2="395.88"/>
+          <line class="cls-3" x1="221.36" y1="468.12" x2="275.36" y2="431.88"/>
+          <line class="cls-3" x1="221.36" y1="504.12" x2="275.36" y2="467.88"/>
+          <line class="cls-3" x1="221.36" y1="396.12" x2="275.36" y2="359.88"/>
+        </g>
+      </g>
+      <polygon class="cls-12" points="234 396 243 414 234 459 234 477 252 504 243 414 252 414 252 387 234 396"/>
+      <polygon class="cls-5" points="189 360 144 360 144 504 360 504 360 360 315 360 252 504 189 360"/>
+      <g class="cls-10">
+        <g class="cls-7">
+          <g>
+            <line class="cls-2" x1="351" y1="360" x2="351" y2="504"/>
+            <line class="cls-2" x1="153" y1="360" x2="153" y2="504"/>
+            <line class="cls-2" x1="333" y1="360" x2="333" y2="504"/>
+            <line class="cls-2" x1="171" y1="360" x2="171" y2="504"/>
+            <line class="cls-2" x1="315" y1="360" x2="315" y2="504"/>
+            <line class="cls-2" x1="279" y1="360" x2="279" y2="504"/>
+            <line class="cls-2" x1="261" y1="360" x2="261" y2="504"/>
+            <line class="cls-2" x1="243" y1="360" x2="243" y2="504"/>
+            <line class="cls-2" x1="225" y1="360" x2="225" y2="504"/>
+            <line class="cls-2" x1="207" y1="360" x2="207" y2="504"/>
+            <line class="cls-2" x1="189" y1="360" x2="189" y2="504"/>
+            <line class="cls-2" x1="297" y1="360" x2="297" y2="504"/>
+          </g>
+        </g>
+      </g>
+      <rect class="cls-12" x="144" y="360" width="18" height="144"/>
+      <polygon class="cls-12" points="256.17 504 324 396 315 369 333 405 256.17 504"/>
+      <polygon class="cls-12" points="248.34 504 189 414 189 387 180 378 189 360 171 387 189 387 180 423 248.34 504"/>
+      <polygon class="cls-12" points="216 414 234 396 252 387 252 387 288 405 252 396 216 414"/>
+      <polygon class="cls-9" points="342 405 315 405 315 387 333 387 342 405"/>
+      <polygon class="cls-11" points="342 405 315 414 315 387 324 396 342 405"/>
+    </g>
+  </g>
+</svg>

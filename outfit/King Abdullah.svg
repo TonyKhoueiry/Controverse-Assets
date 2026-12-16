@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #3c4d12;
+      }
+
+      .cls-2 {
+        fill: #ada687;
+      }
+
+      .cls-3 {
+        fill: #317238;
+      }
+
+      .cls-4 {
+        fill: #969696;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        fill: #9eb338;
+      }
+
+      .cls-7 {
+        fill: #eeaf53;
+      }
+
+      .cls-8 {
+        fill: #8e1d5b;
+      }
+
+      .cls-9 {
+        opacity: .23;
+      }
+
+      .cls-10 {
+        opacity: .2;
+      }
+
+      .cls-11 {
+        fill: #c73437;
+      }
+
+      .cls-12 {
+        fill: #b96b69;
+      }
+
+      .cls-13 {
+        fill: #ee7e32;
+      }
+
+      .cls-14 {
+        fill: #2e3b5d;
+      }
+    </style>
+  </defs>
+  <g id="King_Abdallah_II" data-name="King Abdallah II">
+    <g>
+      <g>
+        <polygon class="cls-5" points="189 342 189 504 315 504 315 342 252 387 189 342"/>
+        <polygon class="cls-14" points="360 477 360 504 297 504 315 441 315 351 333 351 360 351 360 477"/>
+        <polygon class="cls-14" points="189 450 207 504 144 504 144 477 144 351 171 351 189 351 189 450"/>
+      </g>
+      <g>
+        <rect class="cls-10" x="144" y="351" width="9" height="153"/>
+        <polygon class="cls-9" points="315 342 315 441 297 504 306 378 315 342"/>
+        <polygon class="cls-9" points="189 342 189 450 198 387 189 342"/>
+        <polygon class="cls-11" points="234 405 252 387 270 405 261 423 261 441 270 468 272.92 504 235.96 504 243 441 243 414 234 405"/>
+        <polygon class="cls-9" points="252 387 234 405 216 423 243 414 252 396 288 423 252 387"/>
+        <rect class="cls-6" x="324" y="432" width="9" height="27"/>
+        <g>
+          <rect class="cls-8" x="333.5" y="432.5" width="8" height="26"/>
+          <path class="cls-5" d="M341,433v25h-7v-25h7M342,432h-9v27h9v-27h0Z"/>
+        </g>
+        <rect class="cls-2" x="342" y="432" width="9" height="18"/>
+        <rect class="cls-11" x="324" y="414" width="9" height="27"/>
+        <rect class="cls-13" x="333" y="414" width="9" height="27"/>
+        <rect class="cls-11" x="342" y="414" width="9" height="27"/>
+        <g>
+          <rect class="cls-3" x="351.5" y="414.5" width="8" height="26"/>
+          <path class="cls-5" d="M359,415v25h-7v-25h7M360,414h-9v27h9v-27h0Z"/>
+        </g>
+        <rect class="cls-11" x="351" y="432" width="9" height="27"/>
+        <rect class="cls-6" x="360" y="414" width="9" height="27"/>
+        <rect class="cls-7" x="324" y="432" width="9" height="9"/>
+        <rect class="cls-4" x="342" y="432" width="9" height="9"/>
+        <rect class="cls-1" x="360" y="432" width="9" height="9"/>
+        <circle class="cls-12" cx="333" cy="459" r="9"/>
+        <circle class="cls-7" cx="351" cy="459" r="9"/>
+        <circle class="cls-13" cx="369" cy="459" r="9"/>
+      </g>
+    </g>
+  </g>
+</svg>
