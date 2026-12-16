@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Hair" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f6f6f6;
+      }
+
+      .cls-2 {
+        opacity: .11;
+      }
+    </style>
+  </defs>
+  <g id="Einstein">
+    <g>
+      <g>
+        <polygon class="cls-1" points="396 315 342 324 342 108 360 90 405 117 378 126 450 189 405 189 430.71 234 387 225 432 297 369 270 396 315"/>
+        <polygon class="cls-1" points="81 126 135 126 63 198 117 189 72 270 126 243 108 276.43 126 279 99 315 144 306 162 324 162 261 144 261 162 216 162 126 162 108 342 108 360 90 297 81 315 54 252 90 243 72 198 63 225 81 180 72 81 126"/>
+      </g>
+      <polygon class="cls-2" points="144 261 153 270 126 306 162 279 162 261 144 261"/>
+      <polygon class="cls-2" points="387 261 405 279 360 261 369 288 396 315 351 288 360 324 342 288 342 243 378 243 387 261"/>
+      <polygon class="cls-2" points="90 252 108 225 153 198 162 180 162 207 90 252"/>
+      <polygon class="cls-2" points="117 171 153 153 162 153 144 144 117 171"/>
+      <polygon class="cls-2" points="342 135 378 162 405 171 378 171 342 135"/>
+      <polygon class="cls-2" points="144 108 162 108 162 126 144 108"/>
+      <polygon class="cls-2" points="297 108 315 90 270 108 297 108"/>
+      <polygon class="cls-2" points="225 108 171 90 207 108 225 108"/>
+    </g>
+  </g>
+</svg>

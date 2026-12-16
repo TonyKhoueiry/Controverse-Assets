@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Hair" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        opacity: .13;
+      }
+    </style>
+  </defs>
+  <g id="King_Charles" data-name="King Charles">
+    <polygon class="cls-1" points="171 108 198 108 243 117 225 108 342 108 342 216 378 189 342 108 180 72 135 126 135 153 126 189 126 207 144 207 162 234 162 126 171 108"/>
+    <polygon class="cls-2" points="243 117 207 99 171 99 153 117 135 126 135 153 144 135 162 126 171 108 198 108 243 117"/>
+  </g>
+</svg>
