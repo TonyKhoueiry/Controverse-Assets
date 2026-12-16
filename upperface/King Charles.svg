@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #847369;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-linecap: round;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke: #9e8a81;
+      }
+
+      .cls-5 {
+        opacity: .51;
+      }
+
+      .cls-5, .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        opacity: .29;
+      }
+
+      .cls-7 {
+        fill: #e5b5ad;
+      }
+
+      .cls-3 {
+        opacity: .11;
+        stroke: #000;
+      }
+
+      .cls-8 {
+        fill: #ea3e33;
+        opacity: .14;
+      }
+
+      .cls-9 {
+        opacity: .23;
+      }
+
+      .cls-4 {
+        stroke: #dabdb7;
+        stroke-width: .5px;
+      }
+    </style>
+  </defs>
+  <g id="King_Charles" data-name="King Charles">
+    <g>
+      <g id="face_top" data-name="face top">
+        <polygon class="cls-7" points="342 108 162 108 162 207 126 207 126 261 162 261 342 261 351 189 342 108"/>
+      </g>
+      <g>
+        <polygon class="cls-8" points="324 207 279 216 297 261 324 261 324 207"/>
+        <polygon class="cls-8" points="225 216 180 207 180 261 207 261 225 216"/>
+        <g>
+          <polyline class="cls-3" points="189 153 225 144 279 144 315 153"/>
+          <polyline class="cls-3" points="315 162 279 153 225 153 189 162"/>
+          <g>
+            <polygon class="cls-6" points="266 207 252 207 239 207 225 198 279 198 266 207"/>
+            <line class="cls-2" x1="252" y1="207" x2="225" y2="216"/>
+            <polygon class="cls-9" points="252 180 198 207 225 198 279 198 306 207 252 180"/>
+            <polygon class="cls-5" points="297 189 252 180 306 207 297 189"/>
+            <polygon class="cls-5" points="207 189 198 207 252 180 252 180 207 189"/>
+            <line class="cls-2" x1="252" y1="207" x2="279" y2="216"/>
+            <line class="cls-2" x1="225" y1="207" x2="279" y2="207"/>
+            <g>
+              <polyline class="cls-4" points="234 198 252 180 270 198"/>
+              <line class="cls-1" x1="252" y1="198" x2="252" y2="171"/>
+              <polygon points="252 189 252 189 261 198 243 198 252 189"/>
+              <line class="cls-1" x1="225" y1="198" x2="279" y2="198"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

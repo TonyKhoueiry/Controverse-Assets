@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #b0b0b0;
+        opacity: .5;
+      }
+
+      .cls-2 {
+        opacity: .43;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        opacity: .11;
+      }
+
+      .cls-4 {
+        fill: #e1b6ae;
+      }
+
+      .cls-5 {
+        fill: #dfc3bd;
+      }
+    </style>
+  </defs>
+  <g id="King_Abdallah_II" data-name="King Abdallah II">
+    <g>
+      <g id="face_top" data-name="face top">
+        <polygon class="cls-5" points="342 108 162 108 162 207 126 207 126 261 162 261 342 261 351 189 342 108"/>
+      </g>
+      <g>
+        <polygon class="cls-1" points="198 198 243.26 198 207 189 198 198"/>
+        <polygon class="cls-1" points="306 198 261 198 297 189 306 198"/>
+        <line class="cls-3" x1="252" y1="180" x2="252" y2="198"/>
+      </g>
+      <polyline class="cls-3" points="315 216 279 216 252 207 225 216 189 216"/>
+      <polyline class="cls-3" points="315 207 279 216 252 207 225 216 189 207"/>
+      <line class="cls-3" x1="315" y1="225" x2="279" y2="216"/>
+      <line class="cls-3" x1="225" y1="216" x2="189" y2="225"/>
+      <polyline class="cls-2" points="279 216 270 225 234 225 225 216 252 207 279 216"/>
+      <polyline class="cls-3" points="306 198 279 216 252 207 225 216 198 198"/>
+      <polygon points="225 216 252 198 252 198 252 198 279 216 252 207 225 216"/>
+      <rect class="cls-4" x="288" y="234" width="27" height="27"/>
+      <rect class="cls-4" x="189" y="234" width="27" height="27"/>
+    </g>
+  </g>
+</svg>
