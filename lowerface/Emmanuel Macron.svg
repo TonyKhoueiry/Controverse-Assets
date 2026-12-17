@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ddb5a0;
+      }
+
+      .cls-2 {
+        fill: #e68989;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 1.21px;
+      }
+
+      .cls-4 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        opacity: .25;
+      }
+    </style>
+  </defs>
+  <g id="Emmanuel_Macron" data-name="Emmanuel Macron">
+    <g>
+      <polygon class="cls-1" points="162 260.86 162 342 189 342 189 504 315 504 315 342 342 342 342 260.86 162 260.86"/>
+      <polygon class="cls-2" points="207 306 297 306 306 288 198 288 207 306"/>
+      <rect class="cls-2" x="216" y="279" width="72" height="8.58"/>
+      <polyline class="cls-3" points="315 297 306 288 252 288 198 288 189 297"/>
+      <rect class="cls-5" x="216" y="306" width="72" height="9"/>
+      <g class="cls-4">
+        <polygon points="189 342 189 396 261 365.14 315 360 315 342 342 342 342 270 333 333 315 342 270 360 234 360 189 342"/>
+      </g>
+      <g class="cls-4">
+        <polygon points="324 315 333 279 333 297 324 315"/>
+      </g>
+      <g class="cls-4">
+        <polygon points="180 315 171 279 171 297 180 315"/>
+      </g>
+      <g class="cls-4">
+        <polygon points="162 270 162 342 189 342 171 333 162 270"/>
+      </g>
+    </g>
+  </g>
+</svg>
