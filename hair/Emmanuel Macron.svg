@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Hair" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #87817f;
+      }
+
+      .cls-2 {
+        fill: #4c3e39;
+      }
+
+      .cls-3 {
+        opacity: .25;
+      }
+    </style>
+  </defs>
+  <g id="Emmanuel_Macron" data-name="Emmanuel Macron">
+    <polygon class="cls-3" points="315 144 342 108 315 135 288 126 225 108 297 144 315 144"/>
+    <polygon id="Macron_s_hair" data-name="Macron&amp;apos;s hair" class="cls-2" points="162 270 162 108 225 108 288 135 306 135 315 135 342 108 342 207 342 270 351 270 360 180 378 144 324 81 297 81 315 72 252 72 162 90 126 153 144 189 153 270 162 270"/>
+    <polygon class="cls-1" points="162 270 153 216 162 162 162 270"/>
+    <polyline class="cls-1" points="342 162 351 216 342 270"/>
+  </g>
+</svg>
