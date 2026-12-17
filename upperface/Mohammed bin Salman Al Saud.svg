@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e392bb;
+      }
+
+      .cls-2 {
+        fill: #d8aaa9;
+      }
+
+      .cls-3 {
+        fill: none;
+        opacity: .27;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: .71px;
+      }
+
+      .cls-4 {
+        opacity: .23;
+      }
+
+      .cls-5 {
+        fill: #110806;
+      }
+    </style>
+  </defs>
+  <g id="Mohammed_bin_Salman_Al_Saud" data-name="Mohammed bin Salman Al Saud">
+    <g id="Mohammed_bin_Salman_Al_Saud-2" data-name="Mohammed bin Salman Al Saud">
+      <polygon class="cls-2" points="342 261 351 189 342 108 162 108 162 207 126 207 126 261 342 261"/>
+      <rect class="cls-1" x="180" y="207" width="18" height="18"/>
+      <polygon class="cls-4" points="252 144 216 198 243 207 261 207 288 198 252 144"/>
+      <polygon points="216 198 252 189 288 198 252 180 216 198"/>
+      <polygon class="cls-5" points="333 144 270 135 270 144 333 144 333 144"/>
+      <polygon class="cls-5" points="234 135 171 144 171 144 234 144 234 135"/>
+      <rect class="cls-1" x="306" y="207" width="18" height="18"/>
+    </g>
+    <polyline class="cls-3" points="288 198 252 171 216 198"/>
+  </g>
+</svg>
