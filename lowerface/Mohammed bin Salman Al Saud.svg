@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c9a9a9;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #c36987;
+      }
+
+      .cls-4 {
+        fill: #da7b97;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5, .cls-6 {
+        opacity: .23;
+      }
+
+      .cls-7 {
+        opacity: .2;
+      }
+
+      .cls-8 {
+        fill: #110806;
+      }
+    </style>
+  </defs>
+  <g id="Mohammed_bin_Salman_Al_Saud" data-name="Mohammed bin Salman Al Saud">
+    <polyline class="cls-1" points="162 261 162 342 189 342 189 503.82 315 503.82 315 342 342 342 342 261 252 243 162 261"/>
+    <path class="cls-8" d="M180,261v54l-18-54h0v81h27v27h126v-27h27v-81h0l-18,54v-54h-144ZM189,288h126v45h-126v-45Z"/>
+    <polygon class="cls-7" points="315 369 189 369 189 378 315 369"/>
+    <polygon class="cls-4" points="189 279 189 288 189 306 216 324 288 324 315 306 315 288 315 279 189 279"/>
+    <polygon class="cls-2" points="315 297 189 297 189 279 252 288 315 279 315 297"/>
+    <polygon class="cls-6" points="225 297 216 288 216 297 225 297"/>
+    <polyline class="cls-6" points="297 297 306 279 297 279 297 297"/>
+    <line class="cls-5" x1="216" y1="279" x2="216" y2="297"/>
+    <line class="cls-5" x1="287.87" y1="279" x2="287.87" y2="297"/>
+    <rect class="cls-8" x="225" y="324" width="54" height="9"/>
+    <line class="cls-5" x1="252" y1="288" x2="252" y2="297"/>
+    <rect class="cls-6" x="189" y="279" width="9" height="18"/>
+    <rect class="cls-6" x="306" y="279" width="9" height="18"/>
+    <g>
+      <polygon class="cls-3" points="191.17 278.8 216.08 270.5 287.92 270.5 312.83 278.8 252 287.5 191.17 278.8"/>
+      <path d="M287.84,271l22.83,7.61-58.67,8.38-58.67-8.38,22.83-7.61h71.68M288,270h-72l-27,9,63,9,63-9-27-9h0Z"/>
+    </g>
+  </g>
+</svg>
