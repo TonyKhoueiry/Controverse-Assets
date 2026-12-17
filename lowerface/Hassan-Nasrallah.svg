@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lower_Face" data-name="Lower Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #af6a6e;
+        stroke: #c89380;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 1.42px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #000;
+      }
+
+      .cls-3 {
+        fill: #c3625f;
+      }
+
+      .cls-4 {
+        fill: #666;
+      }
+
+      .cls-5 {
+        fill: #cb968a;
+      }
+
+      .cls-6 {
+        opacity: .2;
+      }
+
+      .cls-7 {
+        opacity: .15;
+      }
+
+      .cls-8 {
+        fill: #cacaca;
+      }
+
+      .cls-9 {
+        fill: #e0a09f;
+        opacity: .43;
+      }
+    </style>
+  </defs>
+  <g id="Hassan_Nasrallah" data-name="Hassan Nasrallah">
+    <polyline class="cls-5" points="162 261 162 342 189 342 189 503.82 315 503.82 315 342 342 342 342 261 252 243 162 261"/>
+    <path class="cls-8" d="M288,279h0l-36-18-36,18h0l-54-18h0v81h27v27h126v-27h27v-81l-54,18h0ZM288,315h-27v-9h-18v9h-27s0-27,0-27l18-9,18-9,18,9,18,9v27Z"/>
+    <g class="cls-7">
+      <path d="M288,279l-36-18-36,18v36l-27,54h126l-27-54v-36ZM288,315h-27v-9h-18v9h-27s0-27,0-27l18-9,18-9,18,9,18,9v27Z"/>
+    </g>
+    <polygon class="cls-3" points="234 297 270 297 288 288 270 279 234 279 216 288 234 297"/>
+    <g class="cls-6">
+      <rect x="225" y="297" width="54" height="9"/>
+    </g>
+    <polyline class="cls-9" points="279 288 270 279 234 279 225 288"/>
+    <g class="cls-6">
+      <path d="M252,261l-36,18v36l27,9,9,36,9-36,27-9v-27s0-9,0-9M288,315h-27v-9h-18v9h-27s0-27,0-27l18-9h18s18,0,18,0l18,9v27Z"/>
+    </g>
+    <g class="cls-6">
+      <polygon points="270 270 234 270 252 261 270 270"/>
+    </g>
+    <polyline class="cls-1" points="270 279 234 279 252 270 252 270 270 279"/>
+    <polygon class="cls-4" points="261 306 243 306 234 297 270 297 261 306"/>
+    <polyline class="cls-2" points="288 297 288 288 270 279 234 279 216 288 216 297"/>
+    <g class="cls-6">
+      <polygon points="189 369 315 369 189 396 189 369"/>
+    </g>
+  </g>
+</svg>
