@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke: #efcc4d;
+        stroke-miterlimit: 10;
+        stroke-width: .71px;
+      }
+
+      .cls-5 {
+        opacity: .23;
+      }
+
+      .cls-6 {
+        opacity: .2;
+      }
+
+      .cls-7 {
+        fill: #816156;
+      }
+
+      .cls-3 {
+        stroke-dasharray: 1.42 1.42;
+      }
+
+      .cls-8 {
+        fill: #efb054;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 1.41 1.41;
+      }
+    </style>
+  </defs>
+  <g id="Mohammed_bin_Salman_Al_Saud" data-name="Mohammed bin Salman Al Saud">
+    <g>
+      <polygon class="cls-1" points="360 360 315 360 315 369 189 369 189 360 144 360 144 504 360 504 360 360"/>
+      <polygon class="cls-7" points="261 450 324 360 360 360 360 504 144 504 144 360 180 360 261 450"/>
+      <rect class="cls-6" x="144" y="360" width="9" height="144"/>
+      <polygon class="cls-8" points="180 360 261 450 315 504 296.1 504 162 360 180 360"/>
+      <polygon class="cls-8" points="261 450 324 360 342 360 279 468 261 450"/>
+      <polygon class="cls-5" points="261 450 315 504 335.72 504 261 450"/>
+      <g>
+        <line class="cls-2" x1="171" y1="360" x2="171.48" y2="360.52"/>
+        <line class="cls-4" x1="172.45" y1="361.55" x2="305.03" y2="502.97"/>
+        <line class="cls-2" x1="305.52" y1="503.48" x2="306" y2="504"/>
+      </g>
+      <line class="cls-3" x1="270" y1="459" x2="333" y2="360"/>
+      <polygon class="cls-5" points="153 423 246.86 504 215.55 504 153 423"/>
+    </g>
+    <polygon class="cls-5" points="315 369 225 387 261 450 180 360 315 360 315 369"/>
+  </g>
+</svg>
