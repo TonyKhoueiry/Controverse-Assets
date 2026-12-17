@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Outfit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #14222d;
+      }
+
+      .cls-2 {
+        fill: #182832;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        opacity: .2;
+      }
+
+      .cls-5 {
+        fill: #c94e34;
+      }
+    </style>
+  </defs>
+  <g id="Emmanuel_Macron" data-name="Emmanuel Macron">
+    <g>
+      <g id="Macron_s_suite" data-name="Macron&amp;apos;s suite">
+        <polygon class="cls-2" points="351 378 315 378 252 436 189 378 153 378 153 504 351 504 351 378"/>
+        <polygon class="cls-3" points="315 369 252 405 189 369 189.01 504 314.95 503.94 315 369"/>
+        <g class="cls-4">
+          <polygon points="207 423 234 414 270 414 297 423 207 423"/>
+        </g>
+        <polygon class="cls-1" points="270 504 233.85 504 234 414 270 414 252 441 270 504"/>
+        <g class="cls-4">
+          <polygon points="170.35 504 153 504 153 378 171 378 170.35 504"/>
+        </g>
+        <g class="cls-4">
+          <polygon points="189.01 408.73 207.01 462.73 189.01 435.73 198.01 471.73 198.04 504 189.01 504 189.01 408.73"/>
+        </g>
+      </g>
+      <rect class="cls-5" x="324" y="405" width="9" height="9"/>
+    </g>
+  </g>
+</svg>
