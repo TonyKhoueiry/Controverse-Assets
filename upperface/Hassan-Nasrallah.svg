@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 1.08px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #4d4d4d;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke-width: 1.17px;
+      }
+
+      .cls-3 {
+        opacity: .2;
+        stroke: #000;
+        stroke-width: 1.07px;
+      }
+
+      .cls-4 {
+        fill: #cb968a;
+      }
+
+      .cls-5 {
+        opacity: .3;
+      }
+
+      .cls-6 {
+        fill: #603934;
+      }
+
+      .cls-7 {
+        fill: #333;
+      }
+    </style>
+  </defs>
+  <g id="Hassan_Nasrallah" data-name="Hassan Nasrallah">
+    <polygon class="cls-4" points="342 261 351 189 342 108 162 108 162 207 126 207 126 261 342 261"/>
+    <g class="cls-5">
+      <polygon class="cls-6" points="279 225 252 207 225 225 225 198 279 198 279 225"/>
+    </g>
+    <line class="cls-3" x1="270" y1="179.45" x2="270" y2="197.45"/>
+    <line class="cls-3" x1="234" y1="179.45" x2="234" y2="197.45"/>
+    <line class="cls-3" x1="323.42" y1="146.15" x2="324.3" y2="175.5"/>
+    <polygon class="cls-7" points="315 162 333 180 324 216 324 198 315 180 270 198 315 162"/>
+    <polygon class="cls-7" points="234 197.45 180 171 171 189 180 216 180 189 234 197.45"/>
+    <polyline class="cls-3" points="189 162 279 225 306 243"/>
+    <polyline class="cls-3" points="252 207 225 225 198 243"/>
+    <polygon points="288 207 216 207 243 198 261 198 288 207"/>
+    <rect class="cls-1" x="261" y="198" width="63" height="36"/>
+    <rect class="cls-2" x="180" y="198" width="63" height="36"/>
+  </g>
+</svg>
