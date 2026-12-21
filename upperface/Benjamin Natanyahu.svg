@@ -45,8 +45,8 @@
     <g>
       <g>
         <rect class="cls-6" x="216" y="207" width="72" height="9"/>
-        <polygon class="cls-5" points="288 153 252 180 261 180 288 171 297 180 288 153"/>
-        <polygon class="cls-5" points="216 162 207 180 216 171 243 180 252 180 216 162"/>
+        <polygon class="cls-5" points="288 153 261 180 261 180 288 171 297 180 288 153"/>
+        <polygon class="cls-5" points="216 162 207 180 216 171 243 180 243 180 216 162"/>
         <polygon points="243 198 252 189 288 207 216 207 243 198"/>
         <polyline class="cls-3" points="288 207 288 225 216 225 216 207 252 207 288 207"/>
         <line class="cls-2" x1="216" y1="144" x2="288" y2="144"/>
