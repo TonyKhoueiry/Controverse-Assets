@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Top_Face" data-name="Top Face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d2ab9e;
+      }
+
+      .cls-2 {
+        opacity: .11;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-4 {
+        stroke: #000;
+      }
+
+      .cls-3 {
+        opacity: .7;
+        stroke: #62483e;
+        stroke-width: 1px;
+      }
+
+      .cls-4 {
+        opacity: .23;
+      }
+
+      .cls-5 {
+        opacity: .51;
+      }
+
+      .cls-6 {
+        fill: #cf9889;
+      }
+    </style>
+  </defs>
+  <g id="Benjamin_Natanyahu" data-name="Benjamin Natanyahu">
+    <g id="face_top" data-name="face top">
+      <polygon class="cls-1" points="342 108 162 108 162 207 126 207 126 261 162 261 342 261 351 189 342 108"/>
+    </g>
+    <g>
+      <g>
+        <rect class="cls-6" x="216" y="207" width="72" height="9"/>
+        <polygon class="cls-5" points="288 153 252 180 261 180 288 171 297 180 288 153"/>
+        <polygon class="cls-5" points="216 162 207 180 216 171 243 180 252 180 216 162"/>
+        <polygon points="243 198 252 189 288 207 216 207 243 198"/>
+        <polyline class="cls-3" points="288 207 288 225 216 225 216 207 252 207 288 207"/>
+        <line class="cls-2" x1="216" y1="144" x2="288" y2="144"/>
+        <line class="cls-3" x1="288" y1="225" x2="306" y2="234"/>
+        <line class="cls-3" x1="216" y1="225" x2="198" y2="234"/>
+      </g>
+      <line class="cls-4" x1="288" y1="215.48" x2="216" y2="215.48"/>
+    </g>
+  </g>
+  <polyline class="cls-2" points="198 207 216 207 198 216"/>
+  <line class="cls-2" x1="306" y1="207" x2="288" y2="207"/>
+  <line class="cls-2" x1="288" y1="207" x2="306" y2="216"/>
+</svg>
